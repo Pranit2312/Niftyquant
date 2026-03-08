@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Logs
+logs/
+*.log
+
+# Trading runtime files
+positions.json
+capital.csv
+trades.csv
+
+# OS
+.DS_Store
+Thumbs.db

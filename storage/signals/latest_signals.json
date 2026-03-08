@@ -1,0 +1,42 @@
+{
+    "RELIANCE.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    },
+    "TCS.NS": {
+        "signal": 1,
+        "macro_exposure": 1.0
+    },
+    "HDFCBANK.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    },
+    "ICICIBANK.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    },
+    "INFY.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    },
+    "ITC.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    },
+    "SBIN.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    },
+    "LT.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    },
+    "AXISBANK.NS": {
+        "signal": -1,
+        "macro_exposure": 1.0
+    },
+    "BAJFINANCE.NS": {
+        "signal": 0,
+        "macro_exposure": 1.0
+    }
+}
